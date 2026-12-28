@@ -1,0 +1,62 @@
+{
+  "nvfp4_blackwell": {
+    "qkv_M8192": {
+      "M": 8192,
+      "K": 5376,
+      "N": 21504,
+      "nvfp4_gemm_ms": 6.261,
+      "nvfp4_gemm_tflops": 302.51,
+      "nvfp4_e2e_ms": 6.625,
+      "nvfp4_e2e_tflops": 285.89
+    },
+    "qkv_M16384": {
+      "M": 16384,
+      "K": 5376,
+      "N": 21504,
+      "nvfp4_gemm_ms": 22.958,
+      "nvfp4_gemm_tflops": 165.01,
+      "nvfp4_e2e_ms": 23.462,
+      "nvfp4_e2e_tflops": 161.46
+    },
+    "mlp_fc1_M16384": {
+      "M": 16384,
+      "K": 5376,
+      "N": 28672,
+      "nvfp4_gemm_ms": 17.132,
+      "nvfp4_gemm_tflops": 294.82,
+      "nvfp4_e2e_ms": 17.976,
+      "nvfp4_e2e_tflops": 280.98
+    },
+    "mlp_fc2_M16384": {
+      "M": 16384,
+      "K": 14336,
+      "N": 5376,
+      "nvfp4_gemm_ms": 8.065,
+      "nvfp4_gemm_tflops": 313.14,
+      "nvfp4_e2e_ms": 9.792,
+      "nvfp4_e2e_tflops": 257.91
+    },
+    "out_M16384": {
+      "M": 16384,
+      "K": 7168,
+      "N": 5376,
+      "nvfp4_gemm_ms": 4.014,
+      "nvfp4_gemm_tflops": 314.59,
+      "nvfp4_e2e_ms": 5.007,
+      "nvfp4_e2e_tflops": 252.2
+    }
+  },
+  "sdpa_backends_S21200": {
+    "FLASH_ATTENTION": {
+      "err": "RuntimeError: No available kernel. Aborting execution."
+    },
+    "CUDNN_ATTENTION": {
+      "ms": 282.59,
+      "tflops": 45.6
+    },
+    "EFFICIENT_ATTENTION": {
+      "ms": 723.55,
+      "tflops": 17.81
+    }
+  }
+}

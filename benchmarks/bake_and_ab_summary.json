@@ -1,0 +1,389 @@
+{
+  "bake": {
+    "rc": 0,
+    "wall_s": 124.56,
+    "peak_vram_mib": 3969.0,
+    "peak_vram_gib": 3.876,
+    "peak_temp_c": 56.0,
+    "avg_gpu_util": 34.7,
+    "tela": {},
+    "tail": [
+      "model video_vae=D:\\AI Kho Tong\\07. Kho Model\\ComfyUI-models\\vae\\minimax_h3_video_vae_fp16.safetensors [comfyui]",
+      "model video_vae_decode=D:\\AI Kho Tong\\07. Kho Model\\ComfyUI-models\\vae\\minimax_h3_video_vae_int8_convrot.safetensors [comfyui]",
+      "model audio_vae=D:\\AI Kho Tong\\07. Kho Model\\ComfyUI-models\\vae\\minimax_h3_audio_vae_fp32.safetensors [comfyui]",
+      "model lora=D:\\AI Kho Tong\\07. Kho Model\\ComfyUI-models\\loras\\minimax_h3_ref2v_turbo_8step_v1.1_768p_h3turbo_bf16.safetensors [path]",
+      "nvfp4 exporting [10/50] (22.5 s)",
+      "nvfp4 exporting [20/50] (39.2 s)",
+      "nvfp4 exporting [30/50] (80.5 s)",
+      "nvfp4 exporting [40/50] (99.2 s)",
+      "nvfp4 exporting [50/50] (121.2 s)",
+      "nvfp4 exported self-contained (11.95 GiB · hsvd_nvfp4_r32_v3 · r=32 · hadamard=none · act_scales=h3-act-scales.safetensors · folded_loras=1 · 121.38 s · <TELA_MODELS>/diffusion_models\\minimax-h3-ref2va-turbo8-baked-nvfp4.safetensors)"
+    ]
+  },
+  "header_check": {
+    "baked_bytes": 12827374512,
+    "baked_gib": 11.946,
+    "baked_sha256_16": "3cf034bf32f906fd",
+    "base_meta": {
+      "format": "nvfp4",
+      "self_contained": "true",
+      "block_size": "16",
+      "scale_dtype": "F8_E4M3",
+      "hadamard": "none",
+      "svd_rank": "32",
+      "calibration": "hessian_nvfp4_schur_r32_v2",
+      "cache_tag": "h3_nvfp4_hsvd_r32_v3|hadamard=none|v5|blk=16|svd_rank=32|cal=hessian_nvfp4_schur_r32_v2|hess=hess_base_ref2va_64|av_lam=0.35|",
+      "weight_scale_search": "awq_4over6",
+      "act_scales": "hessian_av",
+      "av_lambda": "0.35"
+    },
+    "baked_meta": {
+      "format": "nvfp4",
+      "self_contained": "true",
+      "block_size": "16",
+      "scale_dtype": "F8_E4M3",
+      "hadamard": "none",
+      "svd_rank": "32",
+      "calibration": "hsvd_nvfp4_r32_v3",
+      "cache_tag": "h3_nvfp4_hsvd_r32_v3|hadamard=none|v5|blk=16|svd_rank=32|cal=hsvd_nvfp4_r32_v3|",
+      "weight_scale_search": "awq_4over6",
+      "act_scales": "h3-act-scales.safetensors",
+      "tela.schema": "1",
+      "tela.version": "0.6.1",
+      "tela.family": "h3",
+      "tela.role": "dit",
+      "tela.quant.format": "nvfp4",
+      "tela.quant.self_contained": "true",
+      "tela.quant.group_size": "16",
+      "tela.quant.hadamard": "none",
+      "tela.quant.rank": "32",
+      "tela.quant.calibrator": "hsvd_nvfp4_r32_v3",
+      "tela.quant.act_scales": "h3-act-scales.safetensors",
+      "tela.quant.scale_dtype": "F8_E4M3",
+      "tela.quant.cache_tag": "h3_nvfp4_hsvd_r32_v3|hadamard=none|v5|blk=16|svd_rank=32|cal=hsvd_nvfp4_r32_v3|",
+      "tela.quant.weight_scale_search": "awq_4over6",
+      "tela.arch.blocks": "50",
+      "tela.arch.hidden": "5376",
+      "tela.arch.heads": "56",
+      "tela.arch.head_dim": "128",
+      "tela.arch.ffn": "14336",
+      "tela.arch.latent_channels": "24"
+    },
+    "base_num_tensors": 1532,
+    "baked_num_tensors": 1532,
+    "base_dtypes": {
+      "F32": 206,
+      "BF16": 875,
+      "F16": 51,
+      "U8": 200,
+      "F8_E4M3": 200
+    },
+    "baked_dtypes": {
+      "F32": 206,
+      "BF16": 875,
+      "F16": 51,
+      "U8": 200,
+      "F8_E4M3": 200
+    },
+    "only_in_base_count": 0,
+    "only_in_baked_count": 0,
+    "only_in_base_sample": [],
+    "only_in_baked_sample": []
+  },
+  "B2_baked_544p_5s": {
+    "rc": 0,
+    "wall_s": 91.77,
+    "peak_vram_mib": 14673.0,
+    "peak_vram_gib": 14.329,
+    "peak_temp_c": 78.0,
+    "avg_gpu_util": 61.4,
+    "tela": {
+      "load_line": "nvfp4 loaded (11.95 GiB · 27.15 s · r=32 · hadamard=none · smooth=on · resident=50/50 · minimax-h3-ref2va-turbo8-baked-nvfp4.safetensors)",
+      "vae_line": "decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "perf_line": "[tela:perf] qkv_chunk=OFF(rows<=32k) quant_norm=ON attn_gate=ON mlp_gate=ON swiglu_quant=OFF(format) cuda_graph=ON(nodes=1550,replays=1,partial=spark_reblock) pdl=ON(launches=9416) streamed_blocks=0/50 load=0.01s enc=6.71s dit=43.70s vae=12.20s total=90.98s peak_vram=13.92GiB vram_plan=resident=50/50,ring=none,qkv_chunk=0,head_groups=1,branch_stream=off,peak_mib=13964",
+      "swiglu_quant": "OFF(format)",
+      "cuda_graph": "ON(nodes=1550,replays=1,partial=spark_reblock)",
+      "streamed_blocks": "0/50",
+      "load": "0.01s",
+      "enc": "6.71s",
+      "dit": "43.70s",
+      "vae": "12.20s",
+      "total": "90.98s",
+      "peak_vram": "13.92GiB",
+      "launches": 9416
+    },
+    "tail": [
+      "               memory     10.6 GiB of 15.9 GiB in use | arena 0.0 GiB",
+      "               license    BUSL-1.1 (free < $1M) | [redacted-email]",
+      "cuda_graph captured nodes=1550 rows=20493",
+      "video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8",
+      "decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "stages prompt_ms=29.9 sheet_ms=159.9 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=36.1 restore_ms=5.8 sample_ms=43925.5 decode_ms=12202.5",
+      "render · render · 5.2 s at 0.50 MP · 91.0 s (DiT 43.7 · encode 6.7 · decode 12.2 · other 28.4) · 17.6 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "[tela:perf] qkv_chunk=OFF(rows<=32k) quant_norm=ON attn_gate=ON mlp_gate=ON swiglu_quant=OFF(format) cuda_graph=ON(nodes=1550,replays=1,partial=spark_reblock) pdl=ON(launches=9416) streamed_blocks=0/50 load=0.01s enc=6.71s dit=43.70s vae=12.20s total=90.98s peak_vram=13.92GiB vram_plan=resident=50/50,ring=none,qkv_chunk=0,head_groups=1,branch_stream=off,peak_mib=13964",
+      "[tela:perf:warn] cuda_graph=ON(partial=spark_reblock)",
+      "clip i=1/1 guide=none out=<HOME>\\.gemini\\antigravity\\brain\\eef2fa51-0698-4d19-9831-5ed0e75d4c15\\scratch\\h3-bake-ab\\B2_baked_544p_5s_int8.mp4 hit=0 encode_ms=6707.009300 sample_ms=43925.452000 decode_ms=12202.472500 s=90.991873"
+    ],
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "width": 960,
+          "height": 544,
+          "r_frame_rate": "24/1",
+          "nb_frames": "124"
+        }
+      ],
+      "format": {
+        "duration": "5.167000",
+        "size": "1600494"
+      }
+    }
+  },
+  "bf16_temp_deleted": true,
+  "B1_baked_720p_2stage": {
+    "rc": 0,
+    "wall_s": 140.02,
+    "peak_vram_mib": 14776.0,
+    "peak_vram_gib": 14.43,
+    "peak_temp_c": 82.0,
+    "avg_gpu_util": 77.3,
+    "tela": {
+      "load_line": "nvfp4 loaded (11.95 GiB · 33.00 s · r=32 · hadamard=none · smooth=on · resident=50/50 · minimax-h3-ref2va-turbo8-baked-nvfp4.safetensors)",
+      "latent_upscaler_line": "latent_upscaler src=960x544 dst=1280x736 t=57 ms=4376.8",
+      "vae_line": "decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "perf_line": "[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON mlp_gate=ON swiglu_quant=OFF(format) cuda_graph=ON(nodes=3850,replays=1,partial=spark_reblock) pdl=ON(launches=23684) streamed_blocks=0/50 enc=0.36s dit=77.97s vae=22.74s total=139.59s peak_vram=13.96GiB vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=14072",
+      "swiglu_quant": "OFF(format)",
+      "cuda_graph": "ON(nodes=3850,replays=1,partial=spark_reblock)",
+      "streamed_blocks": "0/50",
+      "enc": "0.36s",
+      "dit": "77.97s",
+      "vae": "22.74s",
+      "total": "139.59s",
+      "peak_vram": "13.96GiB",
+      "launches": 23684
+    },
+    "tail": [
+      "               license    BUSL-1.1 (free < $1M) | [redacted-email]",
+      "cuda_graph captured nodes=3850 rows=30919",
+      "latent_upscaler src=960x544 dst=1280x736 t=57 ms=4376.8",
+      "video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8",
+      "decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "stages prompt_ms=21.7 sheet_ms=126.5 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=54.4 restore_ms=4.6 upscale_ms=4376.8 sample_ms=78215.1 decode_ms=22744.4",
+      "render · render · 8.0 s at 0.90 MP · 139.6 s (DiT 78.0 · encode 0.4 · decode 22.7 · other 38.5) · 17.4 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON mlp_gate=ON swiglu_quant=OFF(format) cuda_graph=ON(nodes=3850,replays=1,partial=spark_reblock) pdl=ON(launches=23684) streamed_blocks=0/50 enc=0.36s dit=77.97s vae=22.74s total=139.59s peak_vram=13.96GiB vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=14072",
+      "[tela:perf:warn] cuda_graph=ON(partial=spark_reblock)",
+      "clip i=1/1 guide=none out=<HOME>\\.gemini\\antigravity\\brain\\eef2fa51-0698-4d19-9831-5ed0e75d4c15\\scratch\\h3-bake-ab\\B1_baked_960to1280_8s_int8.mp4 hit=0 encode_ms=358.747500 sample_ms=78215.063200 decode_ms=22744.393500 s=139.586610"
+    ],
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 736,
+          "r_frame_rate": "24/1",
+          "nb_frames": "192"
+        }
+      ],
+      "format": {
+        "duration": "8.000000",
+        "size": "3415891"
+      }
+    }
+  },
+  "B3_baked_720p_native": {
+    "rc": 0,
+    "wall_s": 242.27,
+    "peak_vram_mib": 14718.0,
+    "peak_vram_gib": 14.373,
+    "peak_temp_c": 84.0,
+    "avg_gpu_util": 85.0,
+    "tela": {
+      "load_line": "nvfp4 loaded (11.95 GiB · 26.89 s · r=32 · hadamard=none · smooth=on · resident=50/50 · minimax-h3-ref2va-turbo8-baked-nvfp4.safetensors)",
+      "dit_stream": "dit_stream resident=40/50 streamed=10 ring=block ring_mib=428.7 arena_mib=3860.0 heap_mib=8644.0 branch_mib=0.0",
+      "vae_line": "decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "perf_line": "[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON mlp_gate=ON swiglu_quant=OFF(format) cuda_graph=OFF(streamed_blocks) pdl=ON(launches=38884) streamed_blocks=10/50 load=0.53s enc=11.56s dit=178.60s vae=22.45s total=241.30s peak_vram=13.75GiB vram_plan=resident=40/50,ring=block,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=13783",
+      "swiglu_quant": "OFF(format)",
+      "cuda_graph": "OFF(streamed_blocks)",
+      "streamed_blocks": "10/50",
+      "load": "0.53s",
+      "enc": "11.56s",
+      "dit": "178.60s",
+      "vae": "22.45s",
+      "total": "241.30s",
+      "peak_vram": "13.75GiB",
+      "launches": 38884
+    },
+    "tail": [
+      "               memory     10.6 GiB of 15.9 GiB in use | arena 0.0 GiB",
+      "               license    BUSL-1.1 (free < $1M) | [redacted-email]",
+      "dit_stream resident=40/50 streamed=10 ring=block ring_mib=428.7 arena_mib=3860.0 heap_mib=8644.0 branch_mib=0.0",
+      "video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8",
+      "decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "stages prompt_ms=11064.8 sheet_ms=211.5 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=96.5 restore_ms=531.9 sample_ms=178877.6 decode_ms=22450.1",
+      "render · render · 8.0 s at 0.90 MP · 241.3 s (DiT 178.6 · encode 11.6 · decode 22.5 · other 28.7) · 30.2 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON mlp_gate=ON swiglu_quant=OFF(format) cuda_graph=OFF(streamed_blocks) pdl=ON(launches=38884) streamed_blocks=10/50 load=0.53s enc=11.56s dit=178.60s vae=22.45s total=241.30s peak_vram=13.75GiB vram_plan=resident=40/50,ring=block,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=13783",
+      "[tela:perf:warn] cuda_graph=OFF(streamed_blocks)",
+      "clip i=1/1 guide=none out=<HOME>\\.gemini\\antigravity\\brain\\eef2fa51-0698-4d19-9831-5ed0e75d4c15\\scratch\\h3-bake-ab\\B3_baked_native1280x736_8s_int8.mp4 hit=0 encode_ms=11562.948700 sample_ms=178877.569800 decode_ms=22450.076300 s=241.301462"
+    ],
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 736,
+          "r_frame_rate": "24/1",
+          "nb_frames": "192"
+        }
+      ],
+      "format": {
+        "duration": "8.000000",
+        "size": "3085362"
+      }
+    }
+  },
+  "B4_baked_1080p_2stage": {
+    "rc": 0,
+    "wall_s": 150.71,
+    "peak_vram_mib": 14586.0,
+    "peak_vram_gib": 14.244,
+    "peak_temp_c": 83.0,
+    "avg_gpu_util": 80.8,
+    "tela": {
+      "load_line": "nvfp4 loaded (11.95 GiB · 26.86 s · r=32 · hadamard=none · smooth=on · resident=50/50 · minimax-h3-ref2va-turbo8-baked-nvfp4.safetensors)",
+      "dit_stream": "dit_stream resident=43/50 streamed=7 ring=block ring_mib=428.7 arena_mib=3266.6 heap_mib=9292.0 branch_mib=0.0",
+      "latent_upscaler_line": "latent_upscaler src=960x544 dst=1920x1088 t=57 ms=6281.8",
+      "vae_line": "decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "perf_line": "[tela:perf] qkv_chunk=OFF(rows<=32k) quant_norm=ON attn_gate=ON mlp_gate=ON swiglu_quant=OFF(format) cuda_graph=OFF(streamed_blocks) pdl=ON(launches=16360) streamed_blocks=7/50 load=0.34s enc=0.36s dit=73.09s vae=42.32s total=150.29s peak_vram=13.85GiB vram_plan=resident=43/50,ring=block,qkv_chunk=0,head_groups=1,branch_stream=off,peak_mib=13838",
+      "swiglu_quant": "OFF(format)",
+      "cuda_graph": "OFF(streamed_blocks)",
+      "streamed_blocks": "7/50",
+      "load": "0.34s",
+      "enc": "0.36s",
+      "dit": "73.09s",
+      "vae": "42.32s",
+      "total": "150.29s",
+      "peak_vram": "13.85GiB",
+      "launches": 16360
+    },
+    "tail": [
+      "               license    BUSL-1.1 (free < $1M) | [redacted-email]",
+      "dit_stream resident=43/50 streamed=7 ring=block ring_mib=428.7 arena_mib=3266.6 heap_mib=9292.0 branch_mib=0.0",
+      "latent_upscaler src=960x544 dst=1920x1088 t=57 ms=6281.8",
+      "video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8",
+      "decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "stages prompt_ms=22.1 sheet_ms=129.1 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=48.7 restore_ms=342.6 upscale_ms=6281.8 sample_ms=73276.8 decode_ms=42316.5",
+      "render · render · 8.0 s at 1.99 MP · 150.3 s (DiT 73.1 · encode 0.4 · decode 42.3 · other 34.5) · 18.8 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)",
+      "[tela:perf] qkv_chunk=OFF(rows<=32k) quant_norm=ON attn_gate=ON mlp_gate=ON swiglu_quant=OFF(format) cuda_graph=OFF(streamed_blocks) pdl=ON(launches=16360) streamed_blocks=7/50 load=0.34s enc=0.36s dit=73.09s vae=42.32s total=150.29s peak_vram=13.85GiB vram_plan=resident=43/50,ring=block,qkv_chunk=0,head_groups=1,branch_stream=off,peak_mib=13838",
+      "[tela:perf:warn] cuda_graph=OFF(streamed_blocks)",
+      "clip i=1/1 guide=none out=<HOME>\\.gemini\\antigravity\\brain\\eef2fa51-0698-4d19-9831-5ed0e75d4c15\\scratch\\h3-bake-ab\\B4_baked_960to1920x1088_8s_int8.mp4 hit=0 encode_ms=357.505900 sample_ms=73276.843300 decode_ms=42316.473200 s=150.293482"
+    ],
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1088,
+          "r_frame_rate": "24/1",
+          "nb_frames": "192"
+        }
+      ],
+      "format": {
+        "duration": "8.000000",
+        "size": "7722798"
+      }
+    }
+  },
+  "compare_baked_vs_branch_720p": {
+    "psnr_db": 12.74,
+    "ssim": 0.56265,
+    "mae_255": 42.796,
+    "lab_de": 23.805
+  },
+  "qa": {
+    "base_fp16": {
+      "rc": 1,
+      "passed": false,
+      "issues": 5,
+      "issue_codes": [
+        "FACE_IDENTITY_DRIFT_ARCFACE",
+        "FACE_IDENTITY_DRIFT_ARCFACE",
+        "FACE_BLUR_PER_FRAME",
+        "STATIC_SUBJECT_CAMERA_PUSH",
+        "STATIC_SUBJECT_CAMERA_PUSH"
+      ],
+      "face_detected_ratio": 1.0,
+      "face_median_px": 220.8,
+      "arcface_min_sim": 0.153361,
+      "arcface_median_sim": 0.233629,
+      "arcface_error": null
+    },
+    "base_int8": {
+      "rc": 1,
+      "passed": false,
+      "issues": 5,
+      "issue_codes": [
+        "FACE_IDENTITY_DRIFT_ARCFACE",
+        "FACE_IDENTITY_DRIFT_ARCFACE",
+        "FACE_BLUR_PER_FRAME",
+        "STATIC_SUBJECT_CAMERA_PUSH",
+        "STATIC_SUBJECT_CAMERA_PUSH"
+      ],
+      "face_detected_ratio": 1.0,
+      "face_median_px": 222.844444,
+      "arcface_min_sim": 0.151947,
+      "arcface_median_sim": 0.236352,
+      "arcface_error": null
+    },
+    "B1_baked_720p_2stage": {
+      "rc": 1,
+      "passed": false,
+      "issues": 5,
+      "issue_codes": [
+        "FACE_IDENTITY_DRIFT_ARCFACE",
+        "FACE_IDENTITY_DRIFT_ARCFACE",
+        "FACE_BLUR_PER_FRAME",
+        "FACE_BLUR_PER_FRAME",
+        "STATIC_SUBJECT_CAMERA_PUSH"
+      ],
+      "face_detected_ratio": 1.0,
+      "face_median_px": 233.066667,
+      "arcface_min_sim": 0.111513,
+      "arcface_median_sim": 0.23202,
+      "arcface_error": null
+    },
+    "B3_baked_720p_native": {
+      "rc": 1,
+      "passed": false,
+      "issues": 6,
+      "issue_codes": [
+        "FACE_IDENTITY_DRIFT_ARCFACE",
+        "FACE_IDENTITY_DRIFT_ARCFACE",
+        "FACE_IDENTITY_DRIFT_ARCFACE",
+        "FACE_BLUR_PER_FRAME",
+        "FACE_BLUR_PER_FRAME",
+        "STATIC_SUBJECT_CAMERA_PUSH"
+      ],
+      "face_detected_ratio": 1.0,
+      "face_median_px": 329.577778,
+      "arcface_min_sim": 0.015768,
+      "arcface_median_sim": 0.118839,
+      "arcface_error": null
+    },
+    "B4_baked_1080p_2stage": {
+      "rc": 1,
+      "passed": false,
+      "issues": 2,
+      "issue_codes": [
+        "FACE_IDENTITY_DRIFT_ARCFACE",
+        "STATIC_SUBJECT_CAMERA_PUSH"
+      ],
+      "face_detected_ratio": 1.0,
+      "face_median_px": 338.488889,
+      "arcface_min_sim": 0.218908,
+      "arcface_median_sim": 0.322912,
+      "arcface_error": null
+    }
+  },
+  "quad_grid_path": "<HOME>\\.gemini\\antigravity\\brain\\eef2fa51-0698-4d19-9831-5ed0e75d4c15\\scratch\\h3-bake-ab\\ab_baked_vs_baseline_and_1080p_grid.jpg"
+}
